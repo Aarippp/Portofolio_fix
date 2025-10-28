@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arif Hamdani - Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+  <!-- Navbar -->
+  <header class="bg-gray-900 text-white py-4 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center px-6">
+      <h1 class="text-2xl font-bold">Arif Hamdani</h1>
+      <nav class="space-x-6">
+        <a href="#about" class="hover:text-gray-300">About</a>
+        <a href="#skills" class="hover:text-gray-300">Skills</a>
+        <a href="#contact" class="hover:text-gray-300">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="flex flex-col md:flex-row items-center justify-center min-h-[80vh] bg-gray-100 px-6">
+    <div class="md:w-1/2 text-center md:text-left">
+      <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Hi, I'm <span class="text-blue-600">Arif Hamdani</span></h2>
+      <p class="text-lg text-gray-700 mb-6">Backend Developer specializing in Laravel, PHP API, TailwindCSS, and Bootstrap.</p>
+      <a href="#contact" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">Get In Touch</a>
+    </div>
+    <div class="md:w-1/2 mt-8 md:mt-0 flex justify-center">
+      <!-- Ganti foto.jpg dengan foto kamu -->
+      <img src="assets/pap_gw.jpeg" alt="Arif Hamdani" class="rounded-full shadow-lg w-64 h-64 object-cover border-4 border-blue-600" />
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 bg-white px-6">
+    <div class="container mx-auto text-center md:w-3/4">
+      <h2 class="text-3xl font-bold mb-6 text-blue-600">About Me</h2>
+      <p class="text-lg text-gray-700 leading-relaxed">
+        I am a passionate web developer with a strong foundation in backend technologies, particularly Laravel and PHP API development. 
+        I love building clean, efficient, and maintainable web applications while ensuring great user experience through modern frontend frameworks like TailwindCSS and Bootstrap.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-16 bg-gray-100 px-6">
+    <div class="container mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-10 text-blue-600">Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+          <h3 class="font-semibold text-xl mb-2">Laravel</h3>
+          <p class="text-gray-600">Backend Framework</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+          <h3 class="font-semibold text-xl mb-2">PHP API</h3>
+          <p class="text-gray-600">RESTful Services</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+          <h3 class="font-semibold text-xl mb-2">TailwindCSS</h3>
+          <p class="text-gray-600">Modern Styling</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+          <h3 class="font-semibold text-xl mb-2">Bootstrap</h3>
+          <p class="text-gray-600">Responsive UI</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 bg-white px-6">
+    <div class="container mx-auto text-center md:w-1/2">
+      <h2 class="text-3xl font-bold mb-6 text-blue-600">Contact Me</h2>
+      <p class="text-gray-700 mb-6">Interested in collaborating or just want to say hi? Fill out the form below!</p>
+
+      <form action="#" method="POST" class="space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required />
+        <input type="email" placeholder="Your Email" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required />
+        <textarea placeholder="Your Message" rows="5" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required></textarea>
+        <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-6 mt-16">
+    <p>&copy; 2025 Arif Hamdani. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
